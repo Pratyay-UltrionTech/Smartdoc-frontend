@@ -150,7 +150,7 @@ function AdminHome() {
         ].map(([label, value]) => (
           <article key={String(label)}>
             <span>{label}</span>
-            <strong>{loading || value == null ? '—' : formatCount(value)}</strong>
+            <strong>{loading || value == null ? '—' : formatCount(Number(value))}</strong>
           </article>
         ))}
       </section>
@@ -341,7 +341,7 @@ function ClientAdminHome() {
         ].map(([label, value]) => (
           <article key={String(label)}>
             <span>{label}</span>
-            <strong>{loading || value == null ? '—' : formatCount(value)}</strong>
+            <strong>{loading || value == null ? '—' : formatCount(Number(value))}</strong>
           </article>
         ))}
       </section>
